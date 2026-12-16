@@ -112,7 +112,7 @@ export function Hero() {
         <Reveal delay={200} className="relative mx-auto w-full max-w-md">
           <div className="float-soft absolute -left-6 top-8 z-20 rounded-xl border border-border bg-card/90 px-4 py-3 shadow-xl backdrop-blur md:-left-10">
             <p className="font-mono text-[10px] text-muted-foreground">$ impact — professional</p>
-            <p className="mt-1 font-mono text-xs text-success">2,200+ sites · 34 provinces · 10.4MW</p>
+            <p className="mt-1 font-mono text-xs text-success">2,200+ sites · 34 provinces</p>
           </div>
 
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-border bg-muted shadow-2xl shadow-primary/10">
